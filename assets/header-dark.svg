@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Ben Fillipucci. Senior .NET engineer. I build small tools for reading and tracking code.">
+<rect width="1200" height="260" rx="18" fill="#161a1f" stroke="#30363d"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="19">
+<text x="64" y="66" fill="#9a9ea5">// github.com/BenCoden</text>
+<g transform="translate(770 46)"><rect width="370" height="168" rx="12" fill="#0f1215" stroke="#30363d"/>
+<text x="24" y="40" fill="#9a9ea5">var <tspan fill="#e8e7e3">focus</tspan> = <tspan fill="#7fa8f0">new</tspan>[]</text>
+<text x="24" y="67" fill="#9a9ea5">{</text>
+<text x="48" y="92" fill="#6fd3a0">"C# and .NET"<tspan fill="#9a9ea5">,</tspan></text>
+<text x="48" y="117" fill="#6fd3a0">"developer tools"</text>
+<text x="24" y="144" fill="#9a9ea5">};</text></g></g>
+<g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+<text x="62" y="132" font-size="54" font-weight="700" fill="#e8e7e3">Ben Fillipucci</text>
+<text x="64" y="174" font-size="25" fill="#7fa8f0">Senior .NET engineer</text>
+<text x="64" y="209" font-size="20" fill="#9a9ea5">I build small tools for reading and tracking code.</text>
+</g></svg>
