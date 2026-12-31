@@ -39,7 +39,7 @@
   <tr>
     <td width="50%" valign="top">
       <img src="assets/mra-icon.png" width="40" alt=""><br>
-      <b><a href="https://github.com/BenCoden/markdown-read-aloud">Markdown Read Aloud</a></b><br>
+      <b><a href="https://github.com/BenCoden/ai-markdown-code-reader">AI Markdown &amp; Code Reader</a></b><br>
       Click a paragraph and VS Code reads it to you. C# and XML are read in plain English.<br>
       <br>VS Code extension for Windows · <a href="https://marketplace.visualstudio.com/items?itemName=bencoden.text-to-speech-for-markdown">Install the pre-release</a>
     </td>
